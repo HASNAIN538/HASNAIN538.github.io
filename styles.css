@@ -438,7 +438,7 @@ svg {
 .contact-copy h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
 .contact-copy p { color: var(--muted); margin-top: 14px; max-width: 440px; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-.contact-grid { position: relative; display: grid; gap: 10px; }
+.contact-grid { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .contact-item {
   display: flex; align-items: center; gap: 14px;
   padding: 12px 15px; border-radius: 14px;
@@ -892,6 +892,7 @@ a.contact-item:hover { border-color: var(--accent); transform: translateX(4px); 
   .expertise-grid { grid-template-columns: 1fr; }
   .skill-groups { grid-template-columns: 1fr; }
   .cert-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .contact-grid { grid-template-columns: 1fr; }
   .training-list { grid-template-columns: 1fr; }
   .timeline::before { left: 13px; }
   .timeline-item { padding-left: 44px; }
