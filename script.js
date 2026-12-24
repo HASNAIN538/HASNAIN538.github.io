@@ -199,7 +199,7 @@
 
   if (!reduceMotion && window.matchMedia("(hover: hover)").matches) {
     const spotlightCards = document.querySelectorAll(
-      ".teaser-card, .project-card, .blog-card, .framework-card, .info-card, .highlight-card, .expertise-card, .hobby-card"
+      ".teaser-card, .project-card, .blog-card, .framework-card, .info-card, .highlight-card, .expertise-card, .hobby-card, .report-card"
     );
     spotlightCards.forEach(function (card) {
       card.classList.add("spot");

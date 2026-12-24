@@ -634,6 +634,46 @@ a.contact-item:hover { border-color: var(--accent); transform: translateX(4px); 
 .project-links a:hover svg { transform: translate(2px, -2px); }
 .project-links span { font-size: 0.78rem; color: var(--muted); }
 
+/* Project detail: SOC lab portfolio */
+.report-intro { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: center; }
+.report-intro h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); }
+.report-intro p { color: var(--muted); font-size: 0.98rem; line-height: 1.8; margin-top: 16px; }
+.report-intro .hero-actions { margin-top: 28px; }
+.report-stats { margin-bottom: 0; }
+.report-group + .report-group { margin-top: 64px; }
+.report-group-head {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 20px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--line);
+}
+.report-group-num { display: block; font-family: var(--font-head); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; color: var(--accent); }
+.report-group-head h2 { font-size: clamp(1.3rem, 2.4vw, 1.72rem); margin-top: 6px; }
+.report-count {
+  flex-shrink: 0; padding: 5px 11px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); font-size: 0.74rem; white-space: nowrap;
+}
+.report-group-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.7; margin: 14px 0 22px; max-width: 780px; }
+.report-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.report-card {
+  display: flex; flex-direction: column;
+  padding: 24px; border-radius: 18px;
+  background: var(--surface); border: 1px solid var(--line);
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+.report-card:hover { transform: translateY(-5px); border-color: var(--line-strong); background: var(--surface-2); box-shadow: var(--shadow); }
+.report-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.report-week { font-family: var(--font-head); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.report-type { font-size: 0.64rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.report-card h3 { font-size: 1.02rem; line-height: 1.38; margin-bottom: 8px; }
+.report-card p { color: var(--muted); font-size: 0.85rem; line-height: 1.68; }
+.report-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.report-tags span {
+  padding: 3px 9px; border-radius: 999px; font-size: 0.66rem; font-weight: 500;
+  color: var(--accent); background: rgba(45, 212, 191, 0.08); border: 1px solid rgba(45, 212, 191, 0.2);
+}
+.report-link { display: inline-flex; align-items: center; gap: 5px; margin-top: auto; padding-top: 16px; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+.report-link svg { width: 14px; height: 14px; transition: transform 0.2s ease; }
+.report-card:hover .report-link svg { transform: translate(2px, -2px); }
+
 /* Blog */
 .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .blog-card {
@@ -831,6 +871,7 @@ a.contact-item:hover { border-color: var(--accent); transform: translateX(4px); 
   .teaser-grid { grid-template-columns: repeat(2, 1fr); }
   .blog-grid { grid-template-columns: repeat(2, 1fr); }
   .highlight-grid { grid-template-columns: repeat(2, 1fr); }
+  .report-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 1080px) {
@@ -862,6 +903,7 @@ a.contact-item:hover { border-color: var(--accent); transform: translateX(4px); 
   .nav .nav-cta { justify-content: center; margin-top: 6px; padding: 11px 14px; }
 
   .page-hero { padding: 128px 0 60px; }
+  .report-intro { grid-template-columns: 1fr; gap: 30px; }
   .featured-head { flex-direction: column; align-items: flex-start; gap: 18px; }
   .cta-band { flex-direction: column; align-items: flex-start; gap: 24px; padding: 34px 30px; }
   .project-grid { grid-template-columns: 1fr; }
@@ -904,6 +946,8 @@ a.contact-item:hover { border-color: var(--accent); transform: translateX(4px); 
   .page-hero { padding: 118px 0 52px; }
   .teaser-grid { grid-template-columns: 1fr; }
   .blog-grid { grid-template-columns: 1fr; }
+  .report-grid { grid-template-columns: 1fr; }
+  .report-group-head { flex-direction: column; align-items: flex-start; gap: 10px; }
   .framework-grid { grid-template-columns: 1fr; }
   .highlight-grid { grid-template-columns: repeat(2, 1fr); }
   .cta-section { padding: 8px 0 84px; }
